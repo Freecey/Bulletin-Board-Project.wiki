@@ -1,5 +1,5 @@
 # Table: announce
-
+| COLUMN          |TYPE (MYSQL)  | CONTENT                                                                    |
 |-----------------|:------------:|---------------------------------------------------------------------------:|
 | ann_id          | int          | primary key                                                                |
 | ann_subject     | varchar(128) | Announce Subject                                                           |
