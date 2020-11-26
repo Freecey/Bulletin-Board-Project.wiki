@@ -1,0 +1,14 @@
+# Table: sitesetting
+
+| COLUMN          |TYPE (MYSQL) | CONTENT                                                     |
+|-----------------|:-----------:|------------------------------------------------------------:|
+| pvmsg_id        | int         | primary key                                                 |
+| set_sitename    | varchar(128) | Site Name (put in title and header)                        |
+| set_emailenable | tinyint(1)   | enable site send mail (1=enable,0=disable)                 |
+| set_emailmgr    | varchar(128) | email of teams/manager                                     |
+| set_emailsite   | varchar(128) | email of website                                           | 
+| set_stmpsrv     | varchar(128) | smtp server                                                | 
+| set_stmpport    | int          | smtp port                                                  |
+| set_stmpusr     | varchar(64)  | smtp username                                              | 
+| set_stmppass    | varchar(255) | smtp password                                              | 
+ 
