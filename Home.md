@@ -5,7 +5,8 @@ Welcome to the BSS-QUEEN-Project wiki!
 - [DataBase Structure](https://github.com/Freecey/Bulletin-Board-Project/wiki/DataBase-Structure)
 - [Files & Folder Structure](https://github.com/Freecey/Bulletin-Board-Project/wiki/Files-Folder-Structure)
 - [Screen Shot users/visitor Section](https://github.com/Freecey/Bulletin-Board-Project/wiki/ScreenShot-:-Simple-User)
-- Screen Shot Admin Section
+- Screen Shot Admin Section (soon)
+- FAQ (soon)
 - [License](https://raw.githubusercontent.com/Freecey/Bulletin-Board-Project/master/LICENSE)
 
 
