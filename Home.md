@@ -1,4 +1,4 @@
-Welcome to the BSS-QUEEN-Project wiki!
+# Welcome to the BBS-QUEEN-Project wiki!
 
 - [Project Description](https://github.com/Freecey/Bulletin-Board-Project/wiki/Project-Description)
 - [Install Step by Step](https://github.com/Freecey/Bulletin-Board-Project/wiki/Install)
