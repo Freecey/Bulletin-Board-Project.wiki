@@ -22,4 +22,6 @@
 | user_secquest    | varchar(255)  | Secret question for password recovery                    | 
 | user_secansw    | varchar(255)   | answer of secret question pwd recovery                   | 
 | user_active    | tinyint(1)      | NOT USE for activation link                              |
+| user_ban_by    | int             | user how have made the BAN                               |
 | user_last_ip     | varchar(255)  | last ip of user (update at login)                        | 
+| user_theme    | tinyint(1)      | for theme selection                                       |
