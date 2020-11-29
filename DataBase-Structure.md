@@ -11,4 +11,4 @@
 * [topics](https://github.com/Freecey/Bulletin-Board-Project/wiki/BD-Table:-topics)
 * [users](https://github.com/Freecey/Bulletin-Board-Project/wiki/BD-Table:-users)
 
-![DB Structure image](https://github.com/Freecey/Bulletin-Board-Project/raw/master/resources/db_strucure.jpg?raw=true)
+![DB Structure image](https://github.com/Freecey/Bulletin-Board-Project/raw/master/resources/db_structure.png?raw=true)
