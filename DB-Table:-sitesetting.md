@@ -3,7 +3,8 @@
 | COLUMN          |TYPE (MYSQL) | CONTENT                                                     |
 |-----------------|:-----------:|------------------------------------------------------------:|
 | pvmsg_id        | int         | primary key                                                 |
-| set_sitename    | varchar(128) | Site Name (put in title and header)                        |
+| set_sitename    | varchar(128) | Site Name (top bar)                                        |
+| set_headername  | varchar(128) | Site Name (header)                                         |
 | set_emailenable | tinyint(1)   | enable site send mail (1=enable,0=disable)                 |
 | set_emailmgr    | varchar(128) | email of teams/manager                                     |
 | set_emailsite   | varchar(128) | email of website                                           | 
