@@ -5,7 +5,7 @@
 - [DataBase Structure](https://github.com/Freecey/Bulletin-Board-Project/wiki/DataBase-Structure)
 - [Files & Folder Structure](https://github.com/Freecey/Bulletin-Board-Project/wiki/Files-Folder-Structure)
 - [Screen Shot users/visitor Section](https://github.com/Freecey/Bulletin-Board-Project/wiki/ScreenShot-:-Simple-User)
-- Screen Shot Admin Section (soon)
+- [Screen Shot Admin Section](https://github.com/Freecey/Bulletin-Board-Project/wiki/Screen-Shot:-Admin-Section)
 - FAQ (soon)
 - [License](https://raw.githubusercontent.com/Freecey/Bulletin-Board-Project/master/LICENSE)
 
