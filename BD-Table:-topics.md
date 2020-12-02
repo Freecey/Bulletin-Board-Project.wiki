@@ -10,6 +10,6 @@
 | topic_board     | int | link topic to a board ID                                            | 
 | topic_by    | int          | user id of author                                              |
 | topic_approved     | tinyint  | NOT USE  at this time                                       | 
-| topic_status    | tinyint | for enable or disable or close topic                            | 
+| topic_status    | tinyint |  (0= normal/1=close/2=deleted)                                  | 
 | topic_views    | mediumint | counter +1 when page is open                                   | 
  
