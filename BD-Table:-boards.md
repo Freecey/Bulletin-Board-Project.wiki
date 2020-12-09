@@ -3,7 +3,7 @@
 | COLUMN          |TYPE (MYSQL)  | CONTENT                                                                    |
 |-----------------|:------------:|---------------------------------------------------------------------------:|
 | board_id          | int          | primary key                                                                |
-| board_name     | varchar(255) | Board Name                                                          |
+| board_name     | varchar(64) | Board Name                                                          |
 | board_description     | varchar(255)         | Text Board Description                                                           |
 | board_image        | varchar(255)  | url of image    |
 | board_creat_date        | datetime     | Date of creation of the board                                           |
