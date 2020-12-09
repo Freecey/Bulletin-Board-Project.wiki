@@ -2,7 +2,7 @@
 | COLUMN          |TYPE (MYSQL)  | CONTENT                                                                    |
 |-----------------|:------------:|---------------------------------------------------------------------------:|
 | ann_id          | int          | primary key                                                                |
-| ann_subject     | varchar(128) | Announce Subject                                                           |
+| ann_subject     | varchar(64) | Announce Subject                                                           |
 | ann_content     | text         | Announce Content                                                           |
 | ann_type        | varchar(64)  | (not use a this time but for example 0=news, 1=update, 2=security, ...)    |
 | ann_date        | datetime     | Date of creation of the announce                                           |
