@@ -5,6 +5,7 @@
 * [announce](https://github.com/Freecey/Bulletin-Board-Project/wiki/DB-Table:-announce)
 * [boards](https://github.com/Freecey/Bulletin-Board-Project/wiki/BD-Table:-boards)
 * [logattempts](https://github.com/Freecey/Bulletin-Board-Project/wiki/DB-Table:-logattempts)
+* [loginok](https://github.com/Freecey/Bulletin-Board-Project/wiki/Table:-loginok)
 * [posts](https://github.com/Freecey/Bulletin-Board-Project/wiki/DB-Table:-posts)
 * [post_vote](https://github.com/Freecey/Bulletin-Board-Project/wiki/DB-Table:-post_vote)
 * [pvmsg](https://github.com/Freecey/Bulletin-Board-Project/wiki/BD-Table:-pvmsg)
