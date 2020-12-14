@@ -15,3 +15,7 @@ Show Log only shows last 20 in web interface, but all are stored. (actually).
 ### Admin section mobile version ?
 
 Due to the number of tables, the administration section is designed for desktop only.
+
+### How to access the secret board ?
+
+Type in search box "ilovepizzawithananas".
