@@ -11,3 +11,7 @@ Private messaging only show last 10 messages. (actually).
 ### why i don't show all log ?
 
 Show Log only shows last 20 in web interface, but all are stored. (actually).
+
+### Admin section mobile version ?
+
+Due to the number of tables, the administration section is designed for desktop only
