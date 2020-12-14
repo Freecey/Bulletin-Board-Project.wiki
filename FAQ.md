@@ -19,3 +19,7 @@ Due to the number of tables, the administration section is designed for desktop 
 ### How to access the secret board ?
 
 Type in search box "ilovepizzawithananas".
+
+### Question for password recovery ?
+
+by default a question "Your favorite word ?"  is creat at signup with a random word in the answer. User can change it, in the user's profile.
