@@ -6,4 +6,8 @@ it's normal all uploaded image is convert to webp (for pages speed loading)
 
 ### why i don't show all message in private messaging ?
 
-Private messaging only display 10 last message. (actually).
+Private messaging only show last 10 messages. (actually).
+
+### why i don't show all log ?
+
+Show Log only shows last 20 in web interface, but all are stored. (actually).
